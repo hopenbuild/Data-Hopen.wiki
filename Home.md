@@ -6,4 +6,4 @@ hopen is a work-in-progress build system/task runner with first-class edges and 
 
 Random thoughts:
 
-- Perl might be another good implementation language (see CPAN `Graph`; [`TPath`/`TPath::Forester`](https://metacpan.org/pod/TPath::Forester) could be used to search on the [MST from `Graph`](https://metacpan.org/pod/Graph#Minimum-Spanning-Trees-(MST)) to identify edges)
+- use [`TPath`/`TPath::Forester`](https://metacpan.org/pod/TPath::Forester) to search on the [MST from `Graph`](https://metacpan.org/pod/Graph#Minimum-Spanning-Trees-(MST)) to identify edges?
