@@ -1,4 +1,5 @@
 TODO!
 
 To consider:
-https://medium.com/@julienjorge/an-overview-of-build-systems-mostly-for-c-projects-ac9931494444
+- https://medium.com/@julienjorge/an-overview-of-build-systems-mostly-for-c-projects-ac9931494444
+- The ones listed at https://stackoverflow.com/a/9838604/2877364
