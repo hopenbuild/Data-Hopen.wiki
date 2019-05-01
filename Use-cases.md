@@ -7,3 +7,4 @@ Example use cases for build systems.  "Type" is my own name for each category.  
 | Generator | cmake, autoconf | Generates control files for an Updater or Packer |
 | Looper | {TeX,LaTeX}+BibTeX | Generates output from input, but --- notably --- requires iteration to converge at a fixed point |
 
+Other: generating Travis and Appveyor YML files for different matrices &c.!  Less cargo-culting!
